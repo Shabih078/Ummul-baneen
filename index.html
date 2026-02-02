@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Breakfast?</title>
+    <link rel="stylesheet" href="./public/css/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="banner-gif">
+        <img id="banner" src="./public/images/mid.gif" alt="banner" />
+      </div>
+
+      <!-- QUESTION -->
+      <h1 id="question-heading">
+        Ummul Baneen!! Will you go grab breakfast with me sometime? 🍳🥐😝
+      </h1>
+
+      <!-- FIRST BUTTONS -->
+      <div class="buttons" id="first-buttons">
+        <button id="yes-button" type="button">YES 🍳💖</button>
+        <button id="no-button" type="button">NO 😿</button>
+      </div>
+
+      <!-- STEP 1 -->
+      <div class="step hidden" id="step-one">
+        <img src="./public/images/prank.png" class="popup-img" alt="prank" />
+        <h2>Ain’t no one taking you out for breakfast 🤣🍳</h2>
+
+        <button id="really-yes" type="button">
+          Click if you really wanna go 🥐
+        </button>
+        <button id="really-no" type="button">
+          No I won’t go now 😤
+        </button>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step hidden" id="step-two">
+        <img src="./public/images/sorry.png" class="popup-img" alt="sorry" />
+        <h2>Sorrrriiii 😭 mazak kar raha tha</h2>
+
+        <button type="button">Exit (doesn’t work) 🤪</button>
+        <button id="final-yes" type="button">
+          Ok I can go 🍳💖
+        </button>
+      </div>
+
+      <!-- FINAL -->
+      <div class="step hidden" id="final-step">
+        <img src="./public/images/yes.gif" class="popup-img" alt="final" />
+        <h2>Yayyy 😊🫶 Can’t wait… see you soon 🥐✨</h2>
+      </div>
+    </div>
+
+    <script src="./public/js/script.js"></script>
+  </body>
+</html>
